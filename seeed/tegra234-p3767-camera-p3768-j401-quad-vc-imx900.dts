@@ -678,7 +678,7 @@
 						cam_module0_drivernode0: drivernode0 {
 							pcl_id = "v4l2_sensor";
 							devname = "vc_mipi 9-001a";
-							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux2/i2c@0/vc_mipi@1a";
+							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux2/i2c@1/vc_mipi@1a";
 						};
 					};
 					cam_module1: module1 {
@@ -688,7 +688,7 @@
 						cam_module1_drivernode0: drivernode0 {
 							pcl_id = "v4l2_sensor";
 							devname = "vc_mipi 10-001a";
-							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux2/i2c@1/vc_mipi@1a";
+							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux2/i2c@0/vc_mipi@1a";
 						};
 					};
 					cam_module2: module2 {
@@ -698,7 +698,7 @@
 						cam_module0_drivernode2: drivernode0 {
 							pcl_id = "v4l2_sensor";
 							devname = "vc_mipi 11-001a";
-							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@0/vc_mipi@1a";
+							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@1/vc_mipi@1a";
 						};
 					};
 					cam_module3: module3 {
@@ -708,11 +708,23 @@
 						cam_module1_drivernode2: drivernode0 {
 							pcl_id = "v4l2_sensor";
 							devname = "vc_mipi 12-001a";
-							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@1/vc_mipi@1a";
+							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@0/vc_mipi@1a";
 						};
 					};
 				};
 			};
 		};
 	};
+
+	// This should fix the ordering / naming of the i2c nodes.
+	// Note the four cameras are in "reverse order"
+	fragment-camera@2 {
+    target-path = "/aliases";
+    __overlay__ {
+        i2c9  = "/bus@0/cam_i2cmux2/i2c@1";
+        i2c10 = "/bus@0/cam_i2cmux2/i2c@0";
+        i2c11 = "/bus@0/cam_i2cmux/i2c@1";
+        i2c12 = "/bus@0/cam_i2cmux/i2c@0";
+    };
+};
 };
