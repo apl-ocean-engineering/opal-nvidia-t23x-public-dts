@@ -342,10 +342,7 @@
 									tegra_sinterface         = "serial_c";
 									embedded_metadata_height = "1";
 									readout_orientation      = "0";
-<<<<<<< HEAD
-=======
 									lane_polarity            = "0";
->>>>>>> 0f77e47 (Lane_polarity changes while working with foureyes / Jetpack 7.2.2)
 
 									// ----------------------------------------------------
 									// If you want to use GStreamer with nvarguscamerasrc
@@ -675,39 +672,43 @@
 				 */
 				modules {
 					cam_module0: module0 {
-						badge = "imx900_cam0";
+						badge = "vc_mipi_topleft";
 						position = "topleft";
 						orientation = "1";
 						cam_module0_drivernode0: drivernode0 {
 							pcl_id = "v4l2_sensor";
-							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@0/vc_mipi@1a";
+							devname = "vc_mipi 9-001a";
+							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux2/i2c@0/vc_mipi@1a";
 						};
 					};
 					cam_module1: module1 {
-						badge = "imx900_cam1";
+						badge = "vc_mipi_topright";
 						position = "topright";
 						orientation = "1";
 						cam_module1_drivernode0: drivernode0 {
 							pcl_id = "v4l2_sensor";
-							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux2/i2c@0/vc_mipi@1a";
+							devname = "vc_mipi 10-001a";
+							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux2/i2c@1/vc_mipi@1a";
 						};
 					};
 					cam_module2: module2 {
-						badge = "imx900_cam2";
+						badge = "vc_mipi_bottomleft";
 						position = "bottomleft";
 						orientation = "1";
 						cam_module0_drivernode2: drivernode0 {
 							pcl_id = "v4l2_sensor";
-							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@1/vc_mipi@1a";
+							devname = "vc_mipi 11-001a";
+							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@0/vc_mipi@1a";
 						};
 					};
 					cam_module3: module3 {
-						badge = "imx900_cam3";
+						badge = "vc_mipi_bottomright";
 						position = "bottomright";
 						orientation = "1";
 						cam_module1_drivernode2: drivernode0 {
 							pcl_id = "v4l2_sensor";
-							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux2/i2c@1/vc_mipi@1a";
+							devname = "vc_mipi 12-001a";
+							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@1/vc_mipi@1a";
 						};
 					};
 				};
