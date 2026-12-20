@@ -342,6 +342,10 @@
 									tegra_sinterface         = "serial_c";
 									embedded_metadata_height = "1";
 									readout_orientation      = "0";
+<<<<<<< HEAD
+=======
+									lane_polarity            = "0";
+>>>>>>> 0f77e47 (Lane_polarity changes while working with foureyes / Jetpack 7.2.2)
 
 									// ----------------------------------------------------
 									// If you want to use GStreamer with nvarguscamerasrc
@@ -556,6 +560,7 @@
 									tegra_sinterface         = "serial_d";
 									embedded_metadata_height = "1";
 									readout_orientation      = "0";
+									lane_polarity            = "0";
 
 									// ----------------------------------------------------
 									// If you want to use GStreamer with nvarguscamerasrc
