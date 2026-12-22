@@ -695,7 +695,7 @@
 						badge = "vc_mipi_bottomleft";
 						position = "bottomleft";
 						orientation = "1";
-						cam_module0_drivernode2: drivernode0 {
+						cam_module2_drivernode0: drivernode0 {
 							pcl_id = "v4l2_sensor";
 							devname = "vc_mipi 11-001a";
 							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@1/vc_mipi@1a";
@@ -705,7 +705,7 @@
 						badge = "vc_mipi_bottomright";
 						position = "bottomright";
 						orientation = "1";
-						cam_module1_drivernode2: drivernode0 {
+						cam_module3_drivernode0: drivernode0 {
 							pcl_id = "v4l2_sensor";
 							devname = "vc_mipi 12-001a";
 							sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@0/vc_mipi@1a";
