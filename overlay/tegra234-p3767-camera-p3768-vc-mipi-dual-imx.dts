@@ -128,24 +128,26 @@
                                 modules {
 #if VC_MIPI_CAM_0 == 1
                                         cam_module0: module0 {
-                                                badge = "jakku_front_vc_mipi";
+                                                badge = "imx296_left";
                                                 position = "front";
                                                 orientation = "1";
                                                 cam_module0_drivernode0: drivernode0 {
                                                         pcl_id = "v4l2_sensor";
-                                                        sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@0/vc_mipi@1a";
+                                                        devname = "vc_mipi 9-001a";
+                                                        sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@1/vc_mipi@1a";
                                                 };
                                         };
 #endif // VC_MIPI_CAM_0
 
 #if VC_MIPI_CAM_1 == 1
                                         cam_module1: module1 {
-                                                badge = "jakku_rear_vc_mipi";
+                                                badge = "imx296_right";
                                                 position = "rear";
                                                 orientation = "1";
                                                 cam_module1_drivernode0: drivernode0 {
                                                         pcl_id = "v4l2_sensor";
-                                                        sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@1/vc_mipi@1a";
+                                                        devname = "vc_mipi 10-001a";
+                                                        sysfs-device-tree = "/sys/firmware/devicetree/base/bus@0/cam_i2cmux/i2c@0/vc_mipi@1a";
                                                 };
 
                                         };
